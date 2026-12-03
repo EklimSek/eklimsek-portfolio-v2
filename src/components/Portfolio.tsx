@@ -75,7 +75,6 @@ export default function Portfolio({ lang }: { lang: Lang }) {
           <div className="min-w-0 space-y-6">
             <h1
               className="anim-pixel-wipe font-display text-6xl leading-none font-bold text-fg sm:text-7xl"
-              style={{ textShadow: "5px 5px 0 var(--accent)" }}
             >
               {profile.name}
             </h1>

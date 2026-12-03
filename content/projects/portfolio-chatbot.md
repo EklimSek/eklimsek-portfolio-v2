@@ -9,3 +9,4 @@ Eklim built this portfolio website with an AI assistant that answers questions a
 - Production safeguards: per-visitor and global rate limits, input validation, output token caps, an automatic fallback LLM provider, and a strict grounded prompt to reduce hallucinations.
 - Bilingual: the site and chatbot support both English and Khmer. Visitors can ask in Khmer and get answers in Khmer, generated from the English content.
 - Designed to be provider-agnostic, so a self-hosted local model (via Ollama) can be swapped in later.
+- Code: github.com/EklimSek/eklimsek-portfolio-v2

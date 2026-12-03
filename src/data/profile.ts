@@ -56,7 +56,7 @@ export const profile = {
         km: "ជំនួយការនៅផ្នែកខាងលើនៃទំព័រនេះ។ វាស្វែងរកប្រវត្តិរូបរបស់ខ្ញុំដោយប្រើ vector search ហើយឆ្លើយតែពីអ្វីដែលវារកឃើញ ព្រមទាំងបង្ហាញប្រភព ជាភាសាអង់គ្លេស ឬខ្មែរ។",
       },
       stack: ["Next.js", "TypeScript", "Gemini", "pgvector", "Upstash"],
-      code: null,
+      code: "https://github.com/EklimSek/eklimsek-portfolio-v2",
       demo: null,
     },
     {

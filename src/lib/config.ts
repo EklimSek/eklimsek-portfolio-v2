@@ -4,7 +4,7 @@ export const config = {
   // Whose portfolio this is – used in chunks (for better search) and in the prompt.
   owner: {
     name: 'Eklim Sek',
-    contact: 'email at eklimsek2005@gmail.com',
+    contact: 'email at eklimsek@gmail.com',
   },
   embedding: {
     model: 'gemini-embedding-001', // multilingual (incl. Khmer) – keep this stable!

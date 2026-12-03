@@ -10,4 +10,4 @@ Eklim's main projects are a full-stack e-commerce platform (React, Node.js, Expr
 
 ## How can I contact Eklim?
 
-Email eklimsek2005@gmail.com, connect on LinkedIn at linkedin.com/in/eklim-sek-4565b2379, or see Eklim's code on GitHub at github.com/EklimSek.
+Email eklimsek@gmail.com, connect on LinkedIn at linkedin.com/in/eklim-sek-4565b2379, or see Eklim's code on GitHub at github.com/EklimSek.

@@ -30,7 +30,7 @@ export const profile = {
   name: "Eklim Sek",
   handle: "eklimsek",
   links: {
-    email: "eklimsek2005@gmail.com",
+    email: "eklimsek@gmail.com",
     github: "https://github.com/EklimSek",
     linkedin: "https://www.linkedin.com/in/eklim-sek-4565b2379/",
     cv: "#", // TODO: put your CV in /public (e.g. eklim-sek-cv.pdf) and set this to "/eklim-sek-cv.pdf"

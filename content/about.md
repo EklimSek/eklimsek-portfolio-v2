@@ -6,7 +6,7 @@ Eklim Sek is a frontend developer and a third-year (junior) student majoring in 
 
 ## Contact
 
-The best way to reach Eklim is by email at eklimsek2005@gmail.com or on LinkedIn at linkedin.com/in/eklim-sek-4565b2379. Eklim's code is on GitHub at github.com/EklimSek.
+The best way to reach Eklim is by email at eklimsek@gmail.com or on LinkedIn at linkedin.com/in/eklim-sek-4565b2379. Eklim's code is on GitHub at github.com/EklimSek.
 
 ## Location
 

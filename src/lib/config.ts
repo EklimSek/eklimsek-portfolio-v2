@@ -1,10 +1,13 @@
 // Central place for every tunable number. Change behaviour here, not deep in code.
 
+import { profile } from '../data/profile';
+
 export const config = {
   // Whose portfolio this is – used in chunks (for better search) and in the prompt.
+  // Comes from content/about.md, so the name and email are written in one place only.
   owner: {
-    name: 'Eklim Sek',
-    contact: 'email at eklimsek@gmail.com',
+    name: profile.name,
+    contact: `email at ${profile.links.email}`,
   },
   embedding: {
     model: 'gemini-embedding-001', // multilingual (incl. Khmer) – keep this stable!

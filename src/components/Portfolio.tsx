@@ -2,7 +2,7 @@ import ChatTerminal from "@/components/ChatTerminal";
 import MobileNav from "@/components/MobileNav";
 import ThemeToggle from "@/components/ThemeToggle";
 import { profile } from "@/data/profile";
-import { LANG_PATH, ui, type Lang } from "@/i18n";
+import { LANG_PATH, localNumber, ui, type Lang } from "@/i18n";
 
 function SectionHeading({ id, children }: { id: string; children: React.ReactNode }) {
   return (
@@ -218,21 +218,24 @@ export default function Portfolio({ lang }: { lang: Lang }) {
         <section aria-labelledby="education" className="border-t-2 border-line py-16">
           <SectionHeading id="education">{t.nav.education}</SectionHeading>
           <div className="mt-8 max-w-prose">
-            <p className="font-mono text-sm text-muted">{profile.education.period[lang]}</p>
+            <p className="font-mono text-sm text-muted">
+              {t.expectedGraduation.replace("{year}", localNumber(profile.education.graduationYear, lang))}
+            </p>
             <h3 className="mt-1 text-xl font-semibold text-fg">
               {profile.education.degree[lang]}{" "}
               <span className="font-normal text-fg/70">
                 {t.at} {profile.education.school[lang]}
               </span>
             </h3>
-            <ul className="mt-3 space-y-1.5 text-fg/85">
-              {profile.education.details[lang].map((d) => (
-                <li key={d} className="flex gap-3">
+            {profile.education.coursework.length > 0 && (
+              <ul className="mt-3 space-y-1.5 text-fg/85">
+                <li className="flex gap-3">
                   <Bullet />
-                  {d}
+                  {t.coursework}
+                  {profile.education.coursework.join(", ")}
                 </li>
-              ))}
-            </ul>
+              </ul>
+            )}
           </div>
         </section>
 

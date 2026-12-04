@@ -3,12 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "profile": "tsx scripts/build-profile.mts",
+    "predev": "npm run profile",
     "dev": "next dev",
+    "prebuild": "npm run profile",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "preingest": "npm run profile",
     "ingest": "tsx scripts/ingest.mts",
+    "pretypecheck": "npm run profile",
     "typecheck": "tsc --noEmit",
+    "pretest": "npm run profile",
     "test": "tsx --test \"src/**/*.test.ts\"",
     "redteam": "tsx scripts/redteam.mts"
   },
@@ -34,6 +40,7 @@
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
     "tsx": "^4.23.15",
-    "typescript": "^5"
+    "typescript": "^5",
+    "yaml": "^2.9.1"
   }
 }

@@ -1,9 +1,16 @@
-// UI text for both languages. Profile content lives in src/data/profile.ts.
+// UI text for both languages. Profile content (projects, skills…) lives in the frontmatter of
+// content/*.md and reaches the page through src/data/profile.ts.
 // Khmer text should be reviewed by a native speaker before going live.
 
 export type Lang = "en" | "km";
 
 export const LANG_PATH: Record<Lang, string> = { en: "/", km: "/km" };
+
+/** A number written with the language's digits (Khmer uses ០–៩). */
+export function localNumber(n: number, lang: Lang): string {
+  const text = String(n);
+  return lang === "km" ? text.replace(/\d/g, (d) => String.fromCharCode(0x17e0 + Number(d))) : text;
+}
 
 export const ui = {
   en: {
@@ -27,6 +34,8 @@ export const ui = {
     viewCode: "View code",
     liveDemo: "Live demo",
     at: "at",
+    expectedGraduation: "Expected graduation {year}",
+    coursework: "Relevant coursework: ",
     languagesISpeak: "Languages I speak",
     skillsHint: "Want detail on any of these? Ask the assistant, for example “Where has Eklim used MongoDB?”",
     howIntro:
@@ -84,6 +93,8 @@ export const ui = {
     viewCode: "មើលកូដ",
     liveDemo: "សាកល្បងផ្ទាល់",
     at: "នៅ",
+    expectedGraduation: "រំពឹងថានឹងបញ្ចប់ការសិក្សានៅឆ្នាំ {year}",
+    coursework: "មុខវិជ្ជាពាក់ព័ន្ធ៖ ",
     languagesISpeak: "ភាសាដែលខ្ញុំនិយាយ",
     skillsHint: "ចង់ដឹងលម្អិត? សួរជំនួយការ AI ឧទាហរណ៍ «តើ Eklim បានប្រើ MongoDB នៅឯណាខ្លះ?»",
     howIntro:

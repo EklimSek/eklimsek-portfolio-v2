@@ -44,3 +44,7 @@ next-env.d.ts
 # local notes (e.g. Claude session ids)
 claude.txt
 claude.txt.txt
+
+/test_report_eklim
+# generated from content/ by scripts/build-profile.mts
+/src/data/profile.generated.ts

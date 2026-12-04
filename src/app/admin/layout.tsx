@@ -3,8 +3,9 @@ import Link from "next/link";
 import { isAdmin } from "@/lib/auth/admin-session";
 import { logout } from "./actions";
 
-// Every admin page reads the session cookie, so nothing here can be prerendered:
-// let the whole /admin segment render at request time.
+// Every admin page reads the session cookie, so the segment always renders at request time
+// (cookies() and connection() make it dynamic). `instant = false` only opts /admin out of
+// Next.js's instant-navigation checks, which don't apply to a page that must wait for the server.
 export const instant = false;
 
 // Non-admins get a 404 rendered inside this layout, so it must not reveal anything

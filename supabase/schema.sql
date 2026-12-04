@@ -5,7 +5,7 @@
 create extension if not exists vector;
 
 -- 2. One row per chunk of your content.
---    768 dimensions must match EMBEDDING_DIMENSIONS in src/lib/config.ts.
+--    768 dimensions must match config.embedding.dimensions in src/lib/config.ts.
 create table if not exists chunks (
   id            bigserial primary key,
   source        text        not null,           -- file the chunk came from, e.g. "projects/chatbot.md"

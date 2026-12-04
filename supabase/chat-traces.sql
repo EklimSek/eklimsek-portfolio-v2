@@ -6,7 +6,7 @@
 -- 1. One row per chatbot answer.
 create table if not exists chat_traces (
   id               bigserial   primary key,
-  conversation_id  text        not null,             -- random chat id from the browser (groups turns)
+  conversation_id  text        not null,             -- sha256(IP + browser chat id), 32 hex chars (groups turns; raw id and IP are not stored)
   created_at       timestamptz not null default now(),
   question         text        not null,             -- the visitor's latest message
   retrieval_query  text        not null,             -- the text actually embedded for search
@@ -35,4 +35,5 @@ grant usage, select on sequence public.chat_traces_id_seq to service_role;
 revoke all on table public.chat_traces from anon, authenticated;
 
 -- Retention: the app deletes traces older than 90 days (config.traces.retentionDays)
--- each time it saves a new one, so no scheduled job is needed.
+-- when it saves a new one, at most once an hour per server instance (config.traces.pruneEveryMs),
+-- so no scheduled job is needed.

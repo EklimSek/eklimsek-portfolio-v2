@@ -86,6 +86,7 @@ export default function Portfolio({ lang }: { lang: Lang }) {
             <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
               <a
                 href={profile.links.cv}
+                download="Eklim-Sek-Resume.pdf"
                 className="pixel-btn border-2 border-accent bg-accent px-4 py-2 text-sm font-medium text-on-accent"
               >
                 {t.downloadCv}

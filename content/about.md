@@ -7,7 +7,7 @@ links:
   email: eklimsek@gmail.com
   github: https://github.com/EklimSek
   linkedin: https://www.linkedin.com/in/eklim-sek-4565b2379/
-  cv: "#" # TODO: put your CV in /public (e.g. eklim-sek-cv.pdf) and set this to "/eklim-sek-cv.pdf"
+  cv: /Eklim-Sek-Resume.pdf # file lives in public/
 tagline:
   en: "I'm a Software Development student in Phnom Penh. I build clean, fast interfaces and full-stack products, currently focused on backend integration and architectural design systems."
   km: "ខ្ញុំជានិស្សិតផ្នែកអភិវឌ្ឍន៍សូហ្វវែរនៅភ្នំពេញ។ ខ្ញុំបង្កើតចំណុចប្រទាក់ដែលស្អាត និងលឿន ព្រមទាំងផលិតផល full-stack ហើយបច្ចុប្បន្នខ្ញុំផ្តោតលើការភ្ជាប់ backend និងការរចនាស្ថាបត្យកម្មប្រព័ន្ធរចនា (design system)។"
